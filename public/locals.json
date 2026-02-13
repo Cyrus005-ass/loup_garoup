@@ -1,0 +1,790 @@
+{
+  "en": {
+    "translation": {
+      "tips": {
+        "1": "When a wolf dies, his identity is revealed to the other players",
+        "2": "The gunner, the witch, the jailer are the only way for the village to kill the fool",
+        "3": "If the icon of a role has a brown background, the player's role is publicly known",
+        "4": "The serial killer can kill wolves and villagers alike, making them a dangerous neutral role",
+        "5": "Wolves can communicate with each other during the night phase to strategize their attacks",
+        "6": "The game usually resolves in 6 nights for a 16 players game"
+      },
+      "teams": {
+        "village": "Village",
+        "werewolves": "Werewolves",
+        "solo": "Solo"
+      },
+      "game": {
+        "title": "Werewolves game",
+        "resume": "Resume (for testdev purposes)",
+        "pause": "Pause (for testdev purposes)",
+        "daytime": "DayTime",
+        "votetime": "VoteTime",
+        "votetimeAftermath": "VoteTime Aftermath",
+        "nighttime": "NightTime",
+        "nighttimeAftermath": "NightTime Aftermath",
+        "left": "left",
+        "youAre": "You are the ",
+        "generalChat": "General Chat",
+        "wolvesChat": "Wolves Chat",
+        "jailChat": "Jail Chat",
+        "mediumChat": "Medium Chat",
+        "emptyGeneralChat": "Here's the discussion of the village",
+        "emptyWolvesChat": "Here's the discussion of the wolves",
+        "emptyJailChat": "Here's the discussion of the jail",
+        "emptyMediumChat": "Here's the discussion with the dead",
+        "writeMessage": "Write a message",
+        "sendMessage": "Send message",
+        "youDied": "You have died!",
+        "goBackToSleep": "It's night, go back to sleep...",
+        "getReady": "Get Ready!",
+        "getReadyDesc": "The game is about to start. Review the roles and click ready when you're prepared.",
+        "rolesInGame": "Roles in this Game",
+        "reviewRoles": "Review the roles before the game starts",
+        "playersReady": "Players Ready",
+        "autoStart": "Game starting in",
+        "ready": "Ready!",
+        "clickReady": "I'm Ready!",
+        "tooltip": {
+          "voteAgainst": "Villagers needs to choose : Vote against a player",
+          "wolfVoteAgainst": "Wolves need to choose who to eat",
+          "seeOrWriteMessage": "See or write a message"
+        },
+        "sideSummary": {
+          "title": "Game's Summary"
+        },
+        "actionBar": {
+          "title": "Action Bar"
+        },
+        "rolesChecklist": "Roles Checklist"
+      },
+      "questionmark": "?",
+      "exclamation": "!",
+      "home": {
+        "1": "How is it going",
+        "2": "Great to see you",
+        "3": "Ready to play",
+        "status": {
+          "1": "Waiting for other players to join, Room:",
+          "2": "Not in a room currently",
+          "3": "Waiting the start of room "
+        }
+      },
+      "prescreen": {
+        "guest": "Play as Guest",
+        "logIn": "Log In",
+        "register": "Register",
+        "loading": "Loading...",
+        "serverLoading": "Server is starting... please wait a moment",
+        "chooseUsername": "Choose your username",
+        "usernameInfo": "Your username must be between 4 and 18 characters",
+        "usernamePlaceholder": "Enter a username",
+        "play": "Play",
+        "guestError": {
+          "tooShort": "Username must be at least 4 characters",
+          "tooLong": "Username must be at most 18 characters",
+          "taken": "This username is already taken"
+        }
+      },
+      "intro": {
+        "title": "Welcome to the game of",
+        "title2": " Werewolves",
+        "ref": "Check the original game here",
+        "additionalInfo": "Unmask the wolves. Protect the village. Who will you trust?",
+        "un": "Username",
+        "em": "Email",
+        "pw": "Password",
+        "lo": "Login",
+        "si": "SignUp",
+        "or": "or",
+        "googleLogin": "Continue with Google",
+        "oauthError": "Google login failed. Please try again.",
+        "loading": {
+          "main": "Connecting to server... please wait",
+          "info": "It may take about 50 seconds when you first connect. Refresh the page if nothing changes."
+        },
+        "nry": "Not Registered Yet? ",
+        "ar": "Already Registered? ",
+        "betterExperience": "For a better experience, play with full screen mode! 👆",
+        "error": {
+          "usernameRequired": "Username is required",
+          "emailRequired": "Email is required",
+          "passwordRequired": "Password is required",
+          "usernameTaken": "This username is already taken",
+          "emailTaken": "This email is already registered",
+          "passwordWeak": "Password must be at least 6 characters with 1 uppercase, 1 lowercase, 1 number and 1 special character",
+          "invalidEmail": "Please enter a valid email address",
+          "signupFailed": "Signup failed. Please try again.",
+          "loginFailed": "Login failed. Please try again.",
+          "serverUnavailable": "Unable to connect to server. Please try again.",
+          "tooManyAttempts": "Too many attempts. Please try again later.",
+          "noAccountFound": "No account found with this email",
+          "incorrectPassword": "Incorrect password. Please try again.",
+          "signupSuccess": "Account created successfully! You can now log in."
+        }
+      },
+      "toggle": {
+        "quit": "Quit Full Screen",
+        "go": "Go Full Screen"
+      },
+      "change": {
+        "volume": "Volume On/Off",
+        "language": "Passer en français"
+      },
+      "logout": "Logout",
+      "menu": {
+        "title": "Main Menu",
+        "matchmaking": "Matchmaking",
+        "soloQuickGame": "Quick Solo",
+        "0": "Quick Game (solo no matchmaking)",
+        "1": "Join Room",
+        "2": "Create Room",
+        "3": "Connected Players",
+        "4": "View Roles",
+        "5": "Edit Profile",
+        "playSection": "Play",
+        "exploreSection": "Explore"
+      },
+      "matchmaking": {
+        "title": "Matchmaking",
+        "searching": "Searching for Match",
+        "description": "Find other players and start a game together!",
+        "join": "Find Match",
+        "info": "Minimum 2 players • Maximum 16 players",
+        "playersWaiting": "Players in Queue",
+        "startingIn": "Game starting in...",
+        "playersList": "Players in Queue:",
+        "cancel": "Cancel Search",
+        "waiting": "Waiting for more players to join..."
+      },
+      "connected": {
+        "title": "Connected Players List",
+        "nousers": "There are no users connected currently"
+      },
+      "goback": "Go Back",
+      "gobackmenu": "Go Back to Main Menu",
+      "quitgame": "Quit Game",
+      "settings": "Settings",
+      "submit": "Submit",
+      "join": {
+        "players": "users",
+        "noroom": "There are no rooms to join currently",
+        "createdBy": "Created by",
+        "playersIncluding": "players including",
+        "currentlyInTheRoom": "currently in the room:",
+        "joinRoom": "Join Room",
+        "selectYourRole": "Select Your Role",
+        "selectRoleDescription": "Choose a role for this game, or leave it random.",
+        "yourRole": "Your Role",
+        "selectRole": "Select a role (optional)",
+        "randomRole": "Random (no preference)",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "theRoomIsFull": "The room is full",
+        "deleteRoom": "Delete Room",
+        "theRoomIsLaunched": "Game currently running",
+        "gameHasEnded": "Game has ended",
+        "NbrLeftToJoin": "places left to join"
+      },
+      "coded": {
+        "by": "coded by dylanp97"
+      },
+      "check": {
+        "repo": "Check my repositories"
+      },
+      "profile": {
+        "avatar": "Avatar Preview",
+        "customize": "Customzie your avatar"
+      },
+      "profile.body": "Body",
+      "profile.head": "Head",
+      "profile.clothes": "Clothes",
+      "profile.eyes": "Eyes",
+      "profile.accessories": "Accessories",
+      "profile.accessoriesColor": "Accessories color",
+      "profile.top": "Top",
+      "profile.hatColor": "Hat color",
+      "profile.hairColor": "Hair color",
+      "profile.clothing": "Clothing",
+      "profile.clothesColor": "Clothes color",
+      "profile.clothingGraphic": "Clothing graphic",
+      "profile.facialHair": "Facial hair",
+      "profile.facialHairColor": "Facial hair color",
+      "profile.mouth": "Mouth",
+      "profile.skinColor": "Skin color",
+      "profile.eyebrows": "Eyebrows",
+      "create": {
+        "stepOne": "Enter a room name",
+        "stepTwo": "Choose game roles",
+        "stepThree": "Enter number of User-controlled players",
+        "stepFour": "Select role for user-controlled players",
+        "stepFive": "Summary of your room",
+        "labelRoomName": "Room name",
+        "labelCPUNumber": "Number Of CPU Players",
+        "nextStep": "Next Step",
+        "previousStep": "Previous Step",
+        "allRolesSelectBtn": "Select All",
+        "allRolesUnSelectBtn": "Unselect All",
+        "totalPlayers": "Total players",
+        "including": "including",
+        "userControlled": "user-controlled players",
+        "CPUControlled": "CPU-controlled players",
+        "submit": "Create room",
+        "roomCreatedWaitingUsers": "The room has been created...and is waiting to be populated with remaining users.",
+        "howManyRealPlayers": "How many real players?",
+        "selectNumberOfPlayers": "Select number of real players",
+        "realPlayers": "Real Players",
+        "realPlayer": "Real Player",
+        "summary": "Room Setup Summary ",
+        "selectRole": "Select a role",
+        "preferredRole": "Preferred Role",
+        "preferredRoleTitle": "Role for the Room Creator",
+        "preferredRoleDescription": "Choose your preferred role for this game. Other players will choose their roles when they join.",
+        "error": {
+          "numberOfPlayers": "(The number of players should be between 2 and 16.)",
+          "CPUNbrNotPossible": "The CPU number is not correct.",
+          "giveRoomName": "You have to give a name to your room.",
+          "needAtLeastOnePlayer": "You need at least one real player"
+        },
+        "info": {
+          "numberOnEachRole": "You can only choose 1 player max per role. But for the classic werewolf and the villager, you can add up a maximum of 3 each if you wish.",
+          "cpuExplanation": "CPU players will automatically fill the remaining spots and play with AI.",
+          "preferredRole": "As for now, only the room creator can choose his game role, we gonna enhance this feature soon",
+          "reviewBeforeStart": "Last chance to review everything"
+        }
+      },
+      "roles": {
+        "team": "Team",
+        "title": "List of Roles",
+        "status1": "Available",
+        "status2": "Half-Playable",
+        "status3": "Still in Development"
+      },
+      "winnerOverlay": {
+        "aliveButLosers": "Alive but losers",
+        "graveyard": "Graveyard:",
+        "as": "as",
+        "wasA": "was a",
+        "wasGraveRobber": "but also the Grave Robber",
+        "wasCursed": "but also the Cursed Villager",
+        "stalemate": "Stalemate!",
+        "stalemateDesc": "The game ended without a clear winner after too many rounds."
+      },
+      "highlights": {
+        "mvpTitle": "Most Valuable Player",
+        "points": "pts",
+        "highlightsTitle": "Game Highlights",
+        "scoreboardTitle": "Scoreboard",
+        "noHighlights": "No standout performances this game.",
+        "seerLegendary": "{{name}} was an all-seeing oracle with {{count}} reveals!",
+        "seerGreat": "Great game by {{name}} the Seer! {{count}} reveals.",
+        "doctorLegendary": "{{name}} the Doctor saved {{count}} lives! Legendary healer!",
+        "doctorGreat": "{{name}} the Doctor saved {{count}} lives!",
+        "witchBalanced": "{{name}} the Witch used both potions wisely!",
+        "witchDeadly": "{{name}} the Witch poisoned {{count}} victims!",
+        "gunnerSharp": "{{name}} the Gunner took down {{count}} targets! Sharpshooter!",
+        "gunnerHitWolf": "{{name}} the Gunner shot a wolf! Bullseye!",
+        "jailerStrict": "{{name}} the Jailer executed {{count}} prisoners!",
+        "jailerJustice": "{{name}} the Jailer brought a wolf to justice!",
+        "mediumLifeGiver": "{{name}} the Medium brought the dead back to life!",
+        "cupidMatchmaker": "{{name}} the Cupid: love conquers all!",
+        "loudmouthExposed": "{{name}} the Loudmouth exposed a wolf with their dying breath!",
+        "loudmouthDecisive": "{{name}} the Loudmouth left a decisive clue!",
+        "captainLeader": "{{name}} the Captain led the village to victory!",
+        "villagerSurvivor": "{{name}} the Villager survived against all odds!",
+        "cursedTurned": "{{name}} was bitten and turned to the dark side!",
+        "skMassacre": "{{name}} the Serial Killer went on a massacre: {{count}} kills!",
+        "skRampage": "{{name}} the Serial Killer went on a rampage: {{count}} kills!",
+        "arsonistApocalypse": "{{name}} the Arsonist scorched {{count}} victims! Apocalypse!",
+        "arsonistInferno": "{{name}} the Arsonist set {{count}} players ablaze!",
+        "foolTrickster": "{{name}} the Fool tricked the entire village!",
+        "ghostVictorious": "{{name}} the Ghost Lady haunted the village to victory!",
+        "ghostHaunting": "{{name}} the Ghost Lady claimed {{count}} souls!",
+        "wolfPackDomination": "The Wolf Pack devoured {{count}} victims! Total domination!",
+        "wolfPackHunger": "The Wolf Pack feasted on {{count}} victims!",
+        "wolfSeerIntel": "{{name}} the Wolf Seer uncovered {{count}} roles for the pack!",
+        "babyWolfRevenge": "{{name}} the Baby Wolf got their revenge from beyond!",
+        "graveRobberScore": "{{name}} the Grave Robber looted a powerful role!"
+      },
+      "serverContent": {
+        "action": {
+          "message": {
+            "addVote": " voted against ",
+            "addWolfVote": " voted to eat ",
+            "protectPotion": " has drank the witch protection potion!",
+            "poisonPotion": "💀🎃 The witch poisoned ",
+            "seer": "👁️ The seer unveiled the identity of ",
+            "wolfSeer": "🐺🔍 The wolf seer has revealed to the wolves the role of ",
+            "wolvesMurdered": "💀🐺 The wolves murdered ",
+            "captainReveal": "👁️👔 The village now know its Captain ",
+            "captainTripleVote": " and its vote is tripled!",
+            "arrestPlayer": " was arrested by the jailer",
+            "executePrisoner": "💀👮‍♂️ The jailer executed its prisoner named ",
+            "shootBullet": "💀🔫 The gunner shot ",
+            "dieWithLover": " is dead because of its loving relation with ",
+            "werewolfReveal": "The autopsy revealed ",
+            "wasWerewolf": " was a werewolf",
+            "wasProtected": "👩🧹 Someone wounds were healed by the witch potion last night!",
+            "wasHealed": "👩‍⚕️ The doctor healed the wounds of",
+            "killedBySK": " was murdered last night by the serial killer...",
+            "numberOfSKKills": "Number of kills by serial killer: ",
+            "graveRobber": "🪦 A grave was looted... ",
+            "heal": "If something happens, the doctor prepares his bandages for ",
+            "pourGasoline": "The pyro poured gasoline onto ",
+            "burnThemDown": "🔥 The Arsonist lights up his fire!",
+            "burnByFire": "💀🔥 The fire burned ",
+            "revive": "✨ The Medium has revived ",
+            "revivedAtDayStart": " has been revived by the Medium!",
+            "reviveFailedGraveLooted": "The Medium tried to revive someone, but the grave was looted...",
+            "mediumAboutToRevive": "✨ The Medium is about to revive someone...",
+            "babyWolfTargetChosen": "The Baby Werewolf has chosen a revenge target!",
+            "babyWolfTargetChanged": "The Baby Werewolf has changed their revenge target!",
+            "babyWolfRevenge": "was killed by the Baby Werewolf's revenge!",
+            "paranormalAccident": "A paranormal accident caused the death of",
+            "loudmouthReveal": "📢 The Loudmouth's dying words revealed that",
+            "loudmouthIs": "is a"
+          }
+        },
+        "wolfVote": {
+          "outcome": {
+            "null": "❌ It seems that the wolves killed no one last night!",
+            "unableToKillSK": "❌ The wolves couldn't kill their target (serial killer)!",
+            "healedByDoctor": "❌ The wolves couldn't kill their target! (healed by the doctor)!"
+          }
+        },
+        "villageVote": {
+          "outcome": {
+            "basic": "💀✉️ Has a result of the village vote, the town decided to kill ",
+            "foolWins": "🤡 The fool wins! 🤡",
+            "null": "🤔 The town couldn't decide who to kill!",
+            "tiebreaker": "⚖️💀 The vote was tied! After days of conflict, fate has decided to eliminate"
+          }
+        },
+        "game": {
+          "daytime": "☀️ The day begins and the villagers discuss recent events.",
+          "votetime": "✉️ Twilight falls on the village; the villagers must vote.",
+          "votetimeAftermath": "✉️ Result of the village's vote n°",
+          "commencementnight": "🌑 A disturbing rumor spreads through the village: werewolves are said to be roaming the streets. The first night begins...",
+          "thankYouForPlaying": "🙏 Thank you for being here and playing! The game starts now...",
+          "nighttime": "🌒 Beware, evil spirits are lurking: it is night!",
+          "nighttimeAftermath": "🌒 End of nighttime n°"
+        }
+      },
+      "roleGuide": {
+        "clickToView": "Click to view your role"
+      },
+      "errorMessage": {
+        "default": "An error occured, please try again later.",
+        "0001": "Don't select yourself!",
+        "0002": "This player is dead. Stop hitting its grave.",
+        "0003": "You can only loot players who are dead.",
+        "0004": "This player is locked up in jail. You can't select him.",
+        "0005": "You can only execute the player who is under arrest.",
+        "0006": "You can't select a wolf to revenge on.",
+        "0007": "You can't select a wolf",
+        "0008": "You can't reveal a player that is not revealed",
+        "0009": "You must select an action",
+        "0010": "selection's blocked ",
+        "0011": "You are dead. You can't do anything.",
+        "0012": "This action has already been used.",
+        "0013": "There's no one to burn, pour the gasoline first",
+        "0014": "You are doing nightmares...",
+        "0015": "This grave has been looted and cannot be revived."
+      }
+    }
+  },
+  "fr": {
+    "translation": {
+      "tips": {
+        "1": "Quand un loup-garou meurt, son identité est révélée aux autres joueurs",
+        "2": "Le tireur, la sorcière, le géôlier sont les seuls moyens pour le village de tuer le fou",
+        "3": "Si l'icône d'un rôle a un fond marron, le rôle du joueur est publiquement connu",
+        "4": "Le tueur en série peut tuer aussi bien les loups que les villageois, ce qui en fait un rôle neutre dangereux",
+        "5": "Les loups peuvent communiquer entre eux pendant la phase de nuit pour élaborer des stratégies d'attaque",
+        "6": "La partie se termine généralement en 6 nuits pour une partie de 16 joueurs"
+      },
+      "teams": {
+        "village": "Village",
+        "werewolves": "Loups-garous",
+        "solo": "Solo"
+      },
+      "game": {
+        "title": "Jeu du Loup-garou",
+        "resume": "Continuer le jeu (pour dev)",
+        "pause": "Mettre le jeu en pause (pour dev)",
+        "daytime": "Jour",
+        "votetime": "Crépuscule : Vote du Village",
+        "votetimeAftermath": "Résultat du Vote",
+        "nighttime": "Nuit",
+        "nighttimeAftermath": "Résultat de la Nuit",
+        "left": "restantes",
+        "youAre": "Vous êtes le/la ",
+        "generalChat": "Discussion du village",
+        "wolvesChat": "Discussion de nuit entre loups",
+        "jailChat": "Discussion de nuit gêolier/prisonnier",
+        "mediumChat": "Discussion avec les morts",
+        "emptyGeneralChat": "Voici la discussion du village",
+        "emptyWolvesChat": "Voici la discussion des loups. Les loups peuvent communiquer entre eux pendant la phase de nuit pour élaborer des stratégies.",
+        "emptyJailChat": "Voici la discussion de la prison. Le géôlier peut interagir avec son prisonnier, afin de voir si ce dernier est innocent ou coupable.",
+        "emptyMediumChat": "Voici la discussion de l'au-delà. La Medium peut communiquer avec les morts pour récolter des informations et ressusciter un joueur mort.",
+        "writeMessage": "Écrire un message",
+        "sendMessage": "Envoyer message",
+        "youDied": "Tu es mort !",
+        "goBackToSleep": "C'est la nuit, retourne te coucher...",
+        "getReady": "Préparez-vous !",
+        "getReadyDesc": "La partie va bientôt commencer. Consultez les rôles et cliquez sur prêt.",
+        "rolesInGame": "Rôles dans cette partie",
+        "reviewRoles": "Consultez les rôles avant le début de la partie",
+        "playersReady": "Joueurs prêts",
+        "autoStart": "Début de la partie (même si les joueurs ne sont pas prêts) dans...",
+        "ready": "Prêt !",
+        "clickReady": "Je suis prêt !",
+        "tooltip": {
+          "voteAgainst": "Le Village doit choisir : Voter contre un joueur",
+          "wolfVoteAgainst": "Les loups peuvent choisir qui dévorer",
+          "seeOrWriteMessage": "Voir ou écrire un message"
+        },
+        "sideSummary": {
+          "title": "Résumé de la partie"
+        },
+        "actionBar": {
+          "title": "Barre d'actions"
+        },
+        "rolesChecklist": "Liste des rôles"
+      },
+      "questionmark": " ?",
+      "exclamation": " !",
+      "home": {
+        "1": "Comment ça va",
+        "2": "Ravi de te revoir",
+        "3": "Prêt pour une partie",
+        "status": {
+          "1": "En attente d'autres joueurs, salle n°",
+          "2": "Tu es actuellement dans aucune salle.",
+          "3": "En attente de lancement de la salle "
+        }
+      },
+      "prescreen": {
+        "guest": "Jouer en invité",
+        "logIn": "Connexion",
+        "register": "Inscription",
+        "loading": "Chargement...",
+        "serverLoading": "Le serveur se réveille après une période d'inactivité... ",
+        "chooseUsername": "Choisissez votre pseudo",
+        "usernameInfo": "Votre pseudo doit contenir entre 4 et 18 caractères",
+        "usernamePlaceholder": "Entrez un pseudo",
+        "play": "Jouer",
+        "guestError": {
+          "tooShort": "Le pseudo doit contenir au moins 4 caractères",
+          "tooLong": "Le pseudo doit contenir au maximum 18 caractères",
+          "taken": "Ce pseudo est déjà pris"
+        }
+      },
+      "intro": {
+        "title": "Bienvenue dans le jeu du",
+        "title2": " Loup-garou",
+        "ref": "Cliquez ici pour voir le jeu officiel Wolvesville",
+        "additionalInfo": "Démasquez les loups. Protégez le village. En qui aurez-vous confiance ?",
+        "un": "Pseudo",
+        "em": "Adresse email",
+        "pw": "Mot de passe",
+        "lo": "Connexion",
+        "si": "Inscription",
+        "or": "ou",
+        "googleLogin": "Continuer avec Google",
+        "oauthError": "Connexion Google a echoue. Veuillez reessayer.",
+        "loading": {
+          "main": "En attente de connexion au serveur...",
+          "info": "Cela prend environ 50 secondes lors de la première connexion. Rafraîchissez la page si rien ne change. C'est normal, je suis en instance gratuite sur Render.com, je n'ai pas l'argent pour prendre un forfait premium."
+        },
+        "nry": "Vous n'avez pas de compte ? ",
+        "ar": "Déjà un compte ? ",
+        "betterExperience": "Pour une meilleure expérience, jouez en mode plein écran ! 👆",
+        "error": {
+          "usernameRequired": "Le pseudo est requis",
+          "emailRequired": "L'adresse email est requise",
+          "passwordRequired": "Le mot de passe est requis",
+          "usernameTaken": "Ce pseudo est déjà pris",
+          "emailTaken": "Cette adresse email est déjà enregistrée",
+          "passwordWeak": "Le mot de passe doit contenir au moins 6 caractères avec 1 majuscule, 1 minuscule, 1 chiffre et 1 caractère spécial",
+          "invalidEmail": "Veuillez entrer une adresse email valide",
+          "signupFailed": "L'inscription a échoué. Veuillez réessayer.",
+          "loginFailed": "La connexion a échoué. Veuillez réessayer.",
+          "serverUnavailable": "Impossible de se connecter au serveur. Veuillez réessayer.",
+          "tooManyAttempts": "Trop de tentatives. Veuillez réessayer plus tard.",
+          "noAccountFound": "Aucun compte trouvé avec cette adresse email",
+          "incorrectPassword": "Mot de passe incorrect. Veuillez réessayer.",
+          "signupSuccess": "Compte créé avec succès ! Vous pouvez maintenant vous connecter."
+        }
+      },
+      "toggle": {
+        "quit": "Quitter Mode Plein Écran",
+        "go": "Mode Plein Écran"
+      },
+      "change": {
+        "volume": "Volume On/Off",
+        "language": "Switch to english"
+      },
+      "logout": "Déconnexion",
+      "menu": {
+        "title": "Menu principal",
+        "matchmaking": "Matchmaking",
+        "soloQuickGame": "Partie Solo",
+        "0": "Partie Rapide (solo & rôle aléatoire)",
+        "1": "Rejoindre",
+        "2": "Créer une salle",
+        "3": "Joueurs connectés",
+        "4": "Liste des roles",
+        "5": "Modifier mon profil",
+        "playSection": "Jouer",
+        "exploreSection": "Explorer"
+      },
+      "matchmaking": {
+        "title": "Matchmaking",
+        "searching": "Recherche de partie",
+        "description": "Trouvez d'autres joueurs et lancez une partie ensemble !",
+        "join": "Trouver une partie",
+        "info": "Minimum 2 joueurs • Maximum 16 joueurs",
+        "playersWaiting": "Joueurs en attente",
+        "startingIn": "La partie commence dans...",
+        "playersList": "Joueurs en file d'attente :",
+        "cancel": "Annuler la recherche",
+        "waiting": "En attente d'autres joueurs..."
+      },
+      "connected": {
+        "title": "Liste des joueurs connectés",
+        "nousers": "Il n'y a pas de joueurs connectés"
+      },
+      "goback": "Retour",
+      "gobackmenu": "← Menu principal",
+      "quitgame": "Quitter la Partie",
+      "settings": "Paramètres",
+      "submit": "Enregistrer",
+      "join": {
+        "noroom": "Il n'y a aucune salle à rejoindre actuellement",
+        "createdBy": "Créer par",
+        "players": "joueurs",
+        "playersIncluding": "players including",
+        "currentlyInTheRoom": "actuellement dans la salle :",
+        "joinRoom": "Rejoindre la salle",
+        "selectYourRole": "Sélectionnez votre rôle",
+        "selectRoleDescription": "Choisissez un rôle pour cette partie, ou laissez-le aléatoire.",
+        "yourRole": "Votre rôle",
+        "selectRole": "Sélectionner un rôle (optionnel)",
+        "randomRole": "Aléatoire (aucune préférence)",
+        "cancel": "Annuler",
+        "confirm": "Confirmer",
+        "theRoomIsFull": "La salle est pleine",
+        "deleteRoom": "Supprimez la salle",
+        "theRoomIsLaunched": "Partie déjà lancée",
+        "gameHasEnded": "La Partie est terminée",
+        "NbrLeftToJoin": "places restantes"
+      },
+      "coded": {
+        "by": "codé par dylanp97"
+      },
+      "check": {
+        "repo": "cliquer pour voir le code"
+      },
+      "profile.body": "Corps",
+      "profile.head": "Tête",
+      "profile.clothes": "Vêtements",
+      "profile.eyes": "Yeux",
+      "profile.accessories": "Accessoires",
+      "profile.accessoriesColor": "Couleur d'accessoires",
+      "profile.top": "Coiffure / Chapeau",
+      "profile.hatColor": "Couleur du chapeau",
+      "profile.hairColor": "Couleur de cheveux",
+      "profile.clothing": "Vêtement",
+      "profile.clothesColor": "Couleur du vêtement",
+      "profile.clothingGraphic": "Symbole sur le vêtement",
+      "profile.facialHair": "Barbe",
+      "profile.facialHairColor": "Couleur de la barbe",
+      "profile.mouth": "Bouche",
+      "profile.skinColor": "Couleur de peau",
+      "profile.eyebrows": "Sourcils",
+      "profile": {
+        "avatar": "Aperçu de l'avatar",
+        "customize": "Personnalisez votre avatar"
+      },
+      "create": {
+        "stepOne": "Définissez un nom pour votre salle",
+        "stepTwo": "Choissisez les roles",
+        "stepThree": "Définissez le nombre de joueurs utilisateurs",
+        "stepFour": "Choissisez les rôles des joueurs contrôlés par un utilisateur",
+        "stepFive": "Résumé de votre salle",
+        "labelRoomName": "Nom de la salle",
+        "labelCPUNumber": "Nombre de joueurs ordinateurs",
+        "nextStep": "Suivant",
+        "previousStep": "Précédent",
+        "allRolesSelectBtn": "Tout sélectionner",
+        "allRolesUnSelectBtn": "Tout désélectionner",
+        "totalPlayers": "Nombre total de joueurs",
+        "including": "Incluant",
+        "userControlled": "joueurs controllés par un utilisateur",
+        "CPUControlled": "joueurs controllés par l'ordinateur",
+        "submit": "Créer la salle",
+        "roomCreatedWaitingUsers": "La salle a été créée... Désormais il faut que d'autres utilisateurs rejoignent celle-ci pour démarrer la partie.",
+        "howManyRealPlayers": "Combien de joueurs réels ?",
+        "selectNumberOfPlayers": "Sélectionnez le nombre de joueurs réels",
+        "realPlayers": "Joueurs réels",
+        "realPlayer": "Joueur réel",
+        "summary": "Résumé de votre Salle ",
+        "selectRole": "Sélectionner un rôle",
+        "preferredRole": "Rôle préféré",
+        "preferredRoleTitle": "Rôle pour le créateur de la salle",
+        "preferredRoleDescription": "Choisissez votre rôle préféré pour cette partie. Les autres joueurs choisiront leur rôle lorsqu'ils rejoindront la salle.",
+        "error": {
+          "numberOfPlayers": "(Le nombre de joueurs doit être compris entre 2 et 16.)",
+          "CPUNbrNotPossible": "Le nombre de joueurs CPU n'est pas correcte",
+          "giveRoomName": "Vous devez donner un nom à votre salle.",
+          "needAtLeastOnePlayer": "Vous devez avoir au moins un joueur réel"
+        },
+        "info": {
+          "numberOnEachRole": "Vous ne pouvez que choisir 1 joueur max par rôle. Exception faite pour le loup-garou classique et le villageois, où vous pouvez en ajoutez jusqu'à 3 chacun si vous le souhaitez.",
+          "cpuExplanation": "Les joueurs CPU rempliront automatiquement les places restantes et joueront avec une IA.",
+          "preferredRole": "À cet endroit là, seul le créateur de la salle peut choisir son rôle, les autres joueurs pourront choisir également lorsqu'il rejoignent la salle.",
+          "reviewBeforeStart": "Est-ce que tout est bon ?"
+        }
+      },
+      "roles": {
+        "team": "Équipe",
+        "title": "Liste des Rôles",
+        "status1": "100% fonctionnel",
+        "status2": "Jouable mais pas complet",
+        "status3": "En cours de développement"
+      },
+      "winnerOverlay": {
+        "aliveButLosers": "Vivants mais perdants",
+        "graveyard": "Cimetière Municipal",
+        "as": "comme",
+        "wasA": "était un",
+        "wasGraveRobber": "mais aussi le Pilleur de Tombe",
+        "wasCursed": "mais aussi le Villageois Maudit",
+        "stalemate": "Match nul !",
+        "stalemateDesc": "La partie s'est terminée sans vainqueur après trop de tours."
+      },
+      "highlights": {
+        "mvpTitle": "Joueur le plus precieux",
+        "points": "pts",
+        "highlightsTitle": "Moments forts",
+        "scoreboardTitle": "Classement",
+        "noHighlights": "Aucune performance marquante cette partie.",
+        "seerLegendary": "{{name}} la Voyante a fait {{count}} revelations ! Oracle legendaire !",
+        "seerGreat": "Belle partie de {{name}} la Voyante ! {{count}} revelations.",
+        "doctorLegendary": "{{name}} le Docteur a sauve {{count}} vies ! Guerisseur legendaire !",
+        "doctorGreat": "{{name}} le Docteur a sauve {{count}} vies !",
+        "witchBalanced": "{{name}} la Sorciere a utilise ses deux potions avec sagesse !",
+        "witchDeadly": "{{name}} la Sorciere a empoisonne {{count}} victimes !",
+        "gunnerSharp": "{{name}} le Tireur a abattu {{count}} cibles ! Tireur d'elite !",
+        "gunnerHitWolf": "{{name}} le Tireur a touche un loup ! En plein dans le mille !",
+        "jailerStrict": "{{name}} le Geolier a execute {{count}} prisonniers !",
+        "jailerJustice": "{{name}} le Geolier a rendu justice contre un loup !",
+        "mediumLifeGiver": "{{name}} le Medium a ramene les morts a la vie !",
+        "cupidMatchmaker": "{{name}} Cupidon : l'amour triomphe de tout !",
+        "loudmouthExposed": "{{name}} la Commere a denonce un loup dans son dernier souffle !",
+        "loudmouthDecisive": "{{name}} la Commere a laisse un indice decisif !",
+        "captainLeader": "{{name}} le Capitaine a mene le village a la victoire !",
+        "villagerSurvivor": "{{name}} le Villageois a survecu contre toute attente !",
+        "cursedTurned": "{{name}} a ete mordu et a rejoint le cote obscur !",
+        "skMassacre": "{{name}} le Tueur en Serie a fait un massacre : {{count}} victimes !",
+        "skRampage": "{{name}} le Tueur en Serie a seme la terreur : {{count}} victimes !",
+        "arsonistApocalypse": "{{name}} le Pyromane a calcine {{count}} victimes ! Apocalypse !",
+        "arsonistInferno": "{{name}} le Pyromane a enflamme {{count}} joueurs !",
+        "foolTrickster": "{{name}} le Fou a berne tout le village !",
+        "ghostVictorious": "{{name}} la Dame Fantome a hante le village jusqu'a la victoire !",
+        "ghostHaunting": "{{name}} la Dame Fantome a emporte {{count}} ames !",
+        "wolfPackDomination": "La Meute a devore {{count}} victimes ! Domination totale !",
+        "wolfPackHunger": "La Meute s'est regale de {{count}} victimes !",
+        "wolfSeerIntel": "{{name}} le Loup Voyant a revele {{count}} roles pour la meute !",
+        "babyWolfRevenge": "{{name}} le Bebe Loup s'est venge depuis l'au-dela !",
+        "graveRobberScore": "{{name}} le Pilleur de Tombe a deterre un role puissant !"
+      },
+      "serverContent": {
+        "action": {
+          "message": {
+            "addVote": " a voté contre ",
+            "addWolfVote": " a voté pour dévourer ",
+            "protectPotion": " a bu la potion de protection de la sorcière !",
+            "poisonPotion": "💀🎃 La sorcière a empoisonné ",
+            "seer": "👁️ La voyante a révélé l'identité de ",
+            "wolfSeer": "🐺🔍 Le loup-voyant a révélé aux loups le rôle de ",
+            "wolvesMurdered": "💀🐺 Les loups ont dévorés ",
+            "captainReveal": "👁️👔 Le village connaît désormais son capitaine ",
+            "captainTripleVote": " son vote compte 3 !",
+            "arrestPlayer": " a été arrêté par le géôlier",
+            "executePrisoner": "💀👮‍♂️ Le géôlier à exécuter son prisonnier ",
+            "shootBullet": "💀🔫 Le tireur a tiré sur ",
+            "dieWithLover": " est mort à cause de sa relation avec son amant ",
+            "werewolfReveal": "L'autopsie a révélé que ",
+            "wasWerewolf": " était un loup-garou",
+            "wasProtected": "👩🧹 Les blessures d'un joueur ont été guerris par la potion de la sorcière cette nuit !",
+            "wasHealed": "👩‍⚕️ Le docteur a soigné les blessures de",
+            "killedBySK": " a été assasiné la nuit dernière par le tueur en série...",
+            "numberOfSKKills": "Nombre de victimes du tueur en série : ",
+            "graveRobber": "🪦 Une tombe vient d'être déterrée ! ",
+            "heal": "Si quelque chose devait se passer ce soir, le docteur a préparer ses pansements pour ",
+            "pourGasoline": "Le pyro a déverser de l'essence sur ",
+            "burnThemDown": "🔥 Le pyromane a mis le feu !!!",
+            "burnByFire": "💀🔥 L'incendie a brûlé ",
+            "revive": "✨ Le Médium a ressuscité ",
+            "revivedAtDayStart": " a été ressuscité par le Médium !",
+            "reviveFailedGraveLooted": "Le Médium a tenté de ressusciter quelqu'un, mais la tombe a été pillée...",
+            "mediumAboutToRevive": "✨ Le Médium s'apprête à ressusciter quelqu'un...",
+            "babyWolfTargetChosen": "Le Bébé Loup a choisi une cible de vengeance !",
+            "babyWolfTargetChanged": "Le Bébé Loup a changé sa cible de vengeance !",
+            "babyWolfRevenge": "a été tué par la vengeance du Bébé Loup !",
+            "paranormalAccident": "Un accident paranormal a causé la mort de",
+            "loudmouthReveal": "📢 Les derniers mots de la Commère ont révélé que",
+            "loudmouthIs": "est"
+          }
+        },
+        "wolfVote": {
+          "outcome": {
+            "null": "❌ Les loups n'ont tués personne cette nuit...",
+            "unableToKillSK": "❌ Les loups n'ont pas pu tué leur cible (tueur en série) !",
+            "healedByDoctor": "❌ Les loups n'ont pas pu tué leur cible (soigné par le docteur) !"
+          }
+        },
+        "villageVote": {
+          "outcome": {
+            "basic": "💀✉️ Après vote, le village a décidé de tuer ",
+            "foolWins": "🤡 Le fou a gagné ! Il vous remercie d'avoir voter contre lui ! 🤡",
+            "null": "🤔 Le village n'a pas su décider qui éliminé...",
+            "tiebreaker": "⚖️💀 Égalité au vote ! Après des jours de conflit, le destin a décidé d'éliminer"
+          }
+        },
+        "game": {
+          "daytime": "☀️ La journée commence et les villageois discutent des derniers événements.",
+          "votetime": "✉️ Le crépuscule tombe sur le village, les villageois peuvent voter.",
+          "votetimeAftermath": "✉️ Résultat du vote du village n°",
+          "commencementnight": "🌑 Une rumeur inquiétante se répand dans le village : des loups-garoux rôderaient. La nuit initiale commence...",
+          "thankYouForPlaying": "🙏 Merci d'être là et de jouer ! La partie démarre maintenant... ",
+          "nighttime": "🌒 Attention, des esprits malfaisants rôdent : c'est la nuit...",
+          "nighttimeAftermath": "🌒 C'est la fin de la nuit n°"
+        }
+      },
+      "roleGuide": {
+        "clickToView": "Cliquez pour voir votre role"
+      },
+      "errorMessage": {
+        "default": "Une erreur est survenue, veuillez réessayer plus tard.",
+        "0001": "Ne vous sélectionnez pas vous-même !",
+        "0002": "Laissez les morts tranquilles !",
+        "0003": "Tu peux seulement fouiller les joueurs morts.",
+        "0004": "Ce joueur est enfermé en prison. Vous ne pouvez pas le sélectionner.",
+        "0005": "Vous ne pouvez exécuter que le joueur qui est sous arrestation.",
+        "0006": "Tu ne peux pas sélectionner un loup pour te venger.",
+        "0007": "Tu ne peux pas sélectionner un loup",
+        "0008": "Tu ne peux pas révéler un joueur qui n'est pas révélé",
+        "0009": "Choisissez une action",
+        "0010": "Sélection bloqué ",
+        "0011": "Tu es mort ! Tu ne peux rien faire.",
+        "0012": "Vous avez déjà utilisé cette action.",
+        "0013": "Il n'y a personne à brûler, déverser de l'essence d'abord",
+        "0014": "Vous faîtes des cauchemards...",
+        "0015": "Cette tombe a été pillée et ne peut pas être ressuscitée."
+      }
+    }
+  }
+}

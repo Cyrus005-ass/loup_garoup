@@ -1,0 +1,202 @@
+@font-face {
+  font-family: "SevenMonsters";
+  src: url("../public/SevenMonstersDemoRegular.ttf") format("truetype");
+}
+
+.wolf-font {
+  font-family: "SevenMonsters", sans-serif;
+}
+
+/* Werewolf theme font - Creepster is loaded via next/font/google in layout.js */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-foreground: #fbfb23;
+  --primary-default: #e50403;
+  --secondary-foreground: #fff;
+  --secondary-default: #52525b;
+  --background: #101010;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-foreground: #fbfb23;
+    --primary-default: #e50403;
+    --secondary-foreground: #fff;
+    --secondary-default: #52525b;
+    --background: #101010;
+  }
+}
+
+html {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+body {
+  color: var(--secondary-foreground);
+  background-color: var(--background);
+  height: 100%;
+}
+
+.actions-list li {
+  padding: 0.2rem 0;
+}
+
+.actions-list hr {
+  margin-top: 0.2rem;
+  margin-bottom: 0.2rem;
+}
+
+/* Add this to your CSS */
+.winner-overlay {
+  z-index: 998;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,
+      0,
+      0,
+      0);
+  /* Semi-transparent background to make the section behind it appear frozen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.winner-message {
+  background: var(--secondary-default);
+  color: rgb(255, 255, 255);
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  /* Add any other styles you want for the winner's message */
+}
+
+.link-underline {
+  border-bottom-width: 0;
+  background-image: linear-gradient(transparent, transparent),
+    linear-gradient(#fff, #fff);
+  background-size: 0 3px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.3s ease-in-out;
+}
+
+.link-underline-black {
+  background-image: linear-gradient(transparent, transparent),
+    linear-gradient(#f2c, #f2c);
+}
+
+.link-underline:hover {
+  background-size: 100% 3px;
+  background-position: 0 100%;
+}
+
+.icon-container:hover svg {
+  stroke: white;
+}
+
+/******************* CSS for Roles Carousel *******************/
+
+.carousel-container {
+  position: absolute;
+  inset: 82% 0%;
+  transform: translateY(-25%);
+  width: 90vw;
+  height: 300px;
+  margin: auto;
+  overflow: hidden;
+  perspective: 1000px;
+}
+
+.carousel-card {
+  will-change: transform, opacity;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+/* Define keyframes for fade-in and fade-out animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+
+/* Class to trigger fade-in animation */
+.fade-in {
+  animation: fadeIn 0.5s forwards;
+}
+
+/* Class to trigger fade-out animation */
+.fade-out {
+  animation: fadeOut 0.5s forwards;
+}
+
+/* In your globals.css or tailwind config */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+input,
+textarea {
+  font-size: 12px;
+  /* iOS ne zoom pas si la taille est >= 16px */
+}
+
+@keyframes ember {
+  0%   { transform: translateY(0) scale(0.6); opacity: 0.8; }
+  50%  { transform: translateY(-45vh) scale(1.2); opacity: 1; }
+  100% { transform: translateY(-100vh) scale(0.3) translateX(40px); opacity: 0; }
+}
+
+.animate-ember {
+  animation: ember linear infinite;
+}
